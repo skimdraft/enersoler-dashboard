@@ -1,6 +1,6 @@
 {
-  "updateTime": "03/12/2026 11:05:31",
-  "timestamp": "2026-12-03T21:05:36.469Z",
+  "updateTime": "03/12/2026 11:10:38",
+  "timestamp": "2026-12-03T21:10:43.100Z",
   "activePlants": 0,
   "totalPlants": 3,
   "totalKVA": 0,
@@ -902,14 +902,14 @@
     },
     {
       "time": "2026-12-03T11:10:00-10:00",
-      "paea_power": null,
-      "temana_power": null,
-      "upf_power": null,
-      "paea_temp": null,
-      "temana_temp": null,
-      "upf_temp": null,
-      "total_power": null,
-      "total_temp": null,
+      "upf_power": 0,
+      "upf_temp": 50.4,
+      "paea_power": 0,
+      "paea_temp": 53.3,
+      "temana_power": 0,
+      "temana_temp": 60.7,
+      "total_power": 0,
+      "total_temp": 0,
       "total_daily_kwh": null
     },
     {
