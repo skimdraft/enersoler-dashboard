@@ -2135,8 +2135,17 @@
   },
   {
     "date": "2026-12-10",
-    "upf_kwh": 1013.5,
-    "paea_kwh": 230.7,
-    "temana_kwh": 214.1
+    "upf_kwh": 1294.1,
+    "paea_kwh": 314.2,
+    "temana_kwh": 287,
+    "paea_peak_kw": 51.02,
+    "temana_peak_kw": 53.71,
+    "upf_peak_kw": 106.97
+  },
+  {
+    "date": "2026-12-11",
+    "upf_kwh": 1022.9,
+    "paea_kwh": 260,
+    "temana_kwh": 200.2
   }
 ]
