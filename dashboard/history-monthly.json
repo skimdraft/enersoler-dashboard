@@ -1,10 +1,5 @@
 [
   {
-    "month": "2026-01",
-    "paea_kwh": 6282.3,
-    "temana_kwh": 6363.4
-  },
-  {
     "month": "2026-02",
     "paea_kwh": 6836.6,
     "temana_kwh": 7161.7
@@ -60,5 +55,11 @@
     "paea_kwh": 7209.1,
     "temana_kwh": 6645.2,
     "upf_kwh": 24130.2
+  },
+  {
+    "month": "2026-12",
+    "paea_kwh": 7591.8,
+    "temana_kwh": 6507.3,
+    "upf_kwh": 23091.9
   }
 ]
